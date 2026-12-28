@@ -8,3 +8,6 @@ All solved problems organized by pattern/category.
 
 ## Arrays & Hashing
 - [FANLA](./CodeChef/Unknown/FANLA) - *Unknown*
+
+## Uncategorized
+- [SMSTR](./CodeChef/Unknown/SMSTR) - *Unknown*
