@@ -10,5 +10,6 @@ All solved problems organized by pattern/category.
 - [FANLA](./CodeChef/Unknown/FANLA) - *Unknown*
 
 ## Uncategorized
+- [DBLSCAN](./CodeChef/Unknown/DBLSCAN) - *Unknown*
 - [SHORTYR](./CodeChef/Unknown/SHORTYR) - *Unknown*
 - [SMSTR](./CodeChef/Unknown/SMSTR) - *Unknown*
