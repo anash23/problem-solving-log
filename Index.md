@@ -10,4 +10,5 @@ All solved problems organized by pattern/category.
 - [FANLA](./CodeChef/Unknown/FANLA) - *Unknown*
 
 ## Uncategorized
+- [SHORTYR](./CodeChef/Unknown/SHORTYR) - *Unknown*
 - [SMSTR](./CodeChef/Unknown/SMSTR) - *Unknown*
